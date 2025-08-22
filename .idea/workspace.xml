@@ -5,7 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ef1b4755-6273-407b-a076-2fefbf2cf24c" name="Changes" comment="First Test Case using Robot">
+      <change afterPath="$PROJECT_DIR$/TestCases/Frames.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TestCases/TC2.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TestCases/TC3.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TestCases/UserKeywords.robot" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TestCases/log.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/TestCases/output.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/TestCases/report.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/TestCases/selenium-screenshot-1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/log.html" beforeDir="false" afterPath="$PROJECT_DIR$/log.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/output.xml" beforeDir="false" afterPath="$PROJECT_DIR$/output.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/report.html" beforeDir="false" afterPath="$PROJECT_DIR$/report.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,18 +26,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "asky666"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;asky666&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/asky666/RobotFramework",
-    "accountId": "8ff58428-b22f-4c02-98ba-13ca83ea06a5"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/asky666/RobotFramework.git&quot;,
+    &quot;accountId&quot;: &quot;8ff58428-b22f-4c02-98ba-13ca83ea06a5&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
@@ -43,6 +54,7 @@
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/ashut/PycharmProjects/RobotFramework/TestCases&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -60,6 +72,11 @@
         <option name="myModuleName" value="RobotFramework" />
       </console-settings>
     </option>
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ashut\PycharmProjects\RobotFramework\TestCases" />
+    </key>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -82,7 +99,9 @@
       <workItem from="1755801061316" duration="409000" />
       <workItem from="1755801499187" duration="5131000" />
       <workItem from="1755831139680" duration="1386000" />
-      <workItem from="1755832597972" duration="2010000" />
+      <workItem from="1755832597972" duration="10702000" />
+      <workItem from="1755889245438" duration="1341000" />
+      <workItem from="1755890893886" duration="3008000" />
     </task>
     <task id="LOCAL-00001" summary="First Test Case using Robot">
       <option name="closed" value="true" />
