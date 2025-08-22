@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ef1b4755-6273-407b-a076-2fefbf2cf24c" name="Changes" comment="First Test Case using Robot" />
+    <list default="true" id="ef1b4755-6273-407b-a076-2fefbf2cf24c" name="Changes" comment="First Test Case using Robot">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -80,7 +82,7 @@
       <workItem from="1755801061316" duration="409000" />
       <workItem from="1755801499187" duration="5131000" />
       <workItem from="1755831139680" duration="1386000" />
-      <workItem from="1755832597972" duration="1000000" />
+      <workItem from="1755832597972" duration="2010000" />
     </task>
     <task id="LOCAL-00001" summary="First Test Case using Robot">
       <option name="closed" value="true" />
